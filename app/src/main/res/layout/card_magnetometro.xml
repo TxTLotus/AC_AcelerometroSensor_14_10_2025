@@ -1,0 +1,48 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginBottom="16dp"
+    android:backgroundTint="#1E1E2E"
+    android:elevation="8dp"
+    android:radius="20dp"
+    app:cardCornerRadius="40dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Magnetómetro"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFB347"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/xMag"
+            android:text="X: 0.00 μT"
+            android:textColor="#FF6B6B"
+            android:layout_height="20dp"
+            android:layout_width="70dp"/>
+
+        <TextView
+            android:id="@+id/yMag"
+            android:text="Y: 0.00 μT"
+            android:textColor="#51CF66"
+            android:layout_height="20dp"
+            android:layout_width="70dp"/>
+
+        <TextView
+            android:id="@+id/zMag"
+            android:text="Z: 0.00 μT"
+            android:textColor="#4DABF7"
+            android:layout_height="20dp"
+            android:layout_width="70dp"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
