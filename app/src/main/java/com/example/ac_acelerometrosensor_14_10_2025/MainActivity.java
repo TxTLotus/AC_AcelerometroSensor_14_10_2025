@@ -65,7 +65,6 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
         Sensor sensor = event.sensor;
 
         if (sensor.getType() == Sensor.TYPE_ACCELEROMETER) {
-            // Mostrar valores dentro del card
             float x1 = event.values[0];
             float y1 = event.values[1];
             float z1 = event.values[2];

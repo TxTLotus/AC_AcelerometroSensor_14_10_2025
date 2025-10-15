@@ -23,8 +23,26 @@
             android:textColor="#00D9FF"
             android:layout_marginBottom="8dp" />
 
-        <TextView android:id="@+id/xAcel" android:text="X: 0.00" android:textColor="#FF6B6B" android:layout_height="20dp" android:layout_width="50dp"/>
-        <TextView android:id="@+id/yAcel" android:text="Y: 0.00" android:textColor="#51CF66" android:layout_height="20dp" android:layout_width="50dp"/>
-        <TextView android:id="@+id/zAcel" android:text="Z: 0.00" android:textColor="#4DABF7" android:layout_height="20dp" android:layout_width="50dp"/>
+        <TextView
+            android:id="@+id/xAcel"
+            android:text="X: 0.00"
+            android:textColor="#FF6B6B"
+            android:layout_height="20dp"
+            android:layout_width="50dp"/>
+
+        <TextView
+            android:id="@+id/yAcel"
+            android:text="Y: 0.00"
+            android:textColor="#51CF66"
+            android:layout_height="20dp"
+            android:layout_width="50dp"/>
+
+        <TextView
+            android:id="@+id/zAcel"
+            android:text="Z: 0.00"
+            android:textColor="#4DABF7"
+            android:layout_height="20dp"
+            android:layout_width="50dp"/>
+
     </LinearLayout>
 </androidx.cardview.widget.CardView>
